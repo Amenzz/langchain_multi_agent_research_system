@@ -1,0 +1,16 @@
+langchain==1.7.1
+langchain-core==1.9.8
+langgraph==1.3.6
+pydantic==2.14.4
+pydantic-core==2.50.5
+python-dotenv
+langchainhub
+langchain_exa
+langchain_google_genai
+streamlit
+beautifulsoup4==4.15.0
+soupsieve==4.1.6
+typing-extensions==4.16.0
+lxml==6.2.1
+charset-normalizer==3.5.3
+requests==2.34.0
