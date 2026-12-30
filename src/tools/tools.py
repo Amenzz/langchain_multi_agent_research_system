@@ -3,7 +3,6 @@ import requests
 from dotenv import load_dotenv
 import os
 from langchain_exa import ExaSearchResults
-from langchain_google_genai import ChatGoogleGenerativeAI
 from bs4 import BeautifulSoup
 from readability import Document
 import re
